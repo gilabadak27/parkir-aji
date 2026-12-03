@@ -1,0 +1,4 @@
+@import url("app.css");
+
+body { display: grid; min-height: 100vh; place-items: center; }
+.login { width: min(390px, 100%); }
